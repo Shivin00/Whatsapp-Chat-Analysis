@@ -342,12 +342,6 @@ Contributions are welcome! Please:
 - November 2025
 - Focus on bridging NLP research with accessible insights
 
-## 🌐 Connect
-
-- GitHub: [Your Profile](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
-
 ## 📚 Resources & Documentation
 
 - [Streamlit Documentation](https://docs.streamlit.io)
